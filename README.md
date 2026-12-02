@@ -14,10 +14,11 @@ Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de 
 - Herramientas: Git, GitHub, NetBeans, XAMPP, Trello
 - Cloud: AWS Cloud Foundations, fundamentos de IA generativa
 
+
 ### Proyectos en GitHub
-|---|---|
-| [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real *(equipo de 6)*. Fui **Product Owner**: definí el alcance del MVP, el backlog priorizado, el impact map y los escenarios de aceptación en Gherkin |
-| [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada 
-| [Quiet System](https://github.com/DrrFunky/quiet-system) | Monitor de ruido ambiental que clasifica el nivel sonoro y publica alertas por MQTT a un dashboard con historial 
-| [AddCars]([https://github.com/USUARIO/REPO](https://github.com/shastin-nav/AddCars)) | App de escritorio para arriendo de autos del ramo Programación Avanzada (en equipo): login por roles, filtros de vehículos y gestión de contratos, con patrón MVC |
-| [Volta](https://www.figma.com/proto/ZsT7ApajHdtB53SJ98czV7/El-equipo-de-Benjam%C3%ADn-Garrido-team-library?node-id=3312-3&starting-point-node-id=3312%3A3&t=FXSvDVAgZRtVIXPh-1) | Diseño UI/UX y sitio responsive para una marca de ropa deportiva
+| Proyecto | Qué hice | Stack |
+|---|---|---|
+| [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real  | Python, OpenAPI 3.1, Docker |
+| [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada | Java, Swing, MySQL |
+| [Quiet System](https://github.com/DrrFunky/quiet-system) | Monitor de ruido ambiental que clasifica el nivel sonoro y publica alertas por MQTT a un dashboard con historial  | ESP32, C++, MQTT, Node-RED |
+| [Volta]| Diseño UI/UX y sitio responsive para una marca de ropa deportiva | Figma, HTML, CSS |
