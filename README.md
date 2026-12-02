@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hola, soy Emilio Santibáñez 👋
 
-<!--
-**ElForceSG/ElForceSG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio Ingeniería en Informática en la Universidad Bernardo O'Higgins (3.er año, ingreso 2024), en Talagante. Busco **práctica profesional** desde diciembre de 2026.
 
-Here are some ideas to get you started:
+Me interesa el desarrollo de software, las bases de datos y la automatización con hardware. Lo que más me distingue es que he trabajado esos tres frentes dentro de un mismo proyecto: la aplicación, el modelo de datos y el dispositivo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de datos o por el circuito, y cierro con una versión que se pueda probar.
+
+### Tecnologías
+- Lenguajes: Java, C, C++, PHP, SQL, HTML/CSS
+- Datos: MySQL, modelamiento de bases de datos, consultas SQL
+- Hardware e IoT: Arduino, ESP32, sensores, relés, MQTT, Tinkercad
+- Diseño: Figma, SketchUp
+- Herramientas: Git, GitHub, NetBeans, XAMPP, Trello
+- Cloud: AWS Cloud Foundations, fundamentos de IA generativa
+
+### Proyectos en GitHub
+|---|---|---|
+| [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real *(equipo de 6)*. Fui **Product Owner**: definí el alcance del MVP, el backlog priorizado, el impact map y los escenarios de aceptación en Gherkin | Python, OpenAPI 3.1, Docker |
+| [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada 
+| [Quiet System](https://github.com/DrrFunky/quiet-system) | Monitor de ruido ambiental que clasifica el nivel sonoro y publica alertas por MQTT a un dashboard con historial 
+| [AddCars]([https://github.com/USUARIO/REPO](https://github.com/shastin-nav/AddCars)) | App de escritorio para arriendo de autos del ramo Programación Avanzada (en equipo): login por roles, filtros de vehículos y gestión de contratos, con patrón MVC |
+| [Volta](https://www.figma.com/proto/ZsT7ApajHdtB53SJ98czV7/El-equipo-de-Benjam%C3%ADn-Garrido-team-library?node-id=3312-3&starting-point-node-id=3312%3A3&t=FXSvDVAgZRtVIXPh-1) | Diseño UI/UX y sitio responsive para una marca de ropa deportiva
