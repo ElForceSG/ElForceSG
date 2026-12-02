@@ -15,8 +15,8 @@ Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de 
 - Cloud: AWS Cloud Foundations, fundamentos de IA generativa
 
 ### Proyectos en GitHub
-|---|---|---|
-| [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real *(equipo de 6)*. Fui **Product Owner**: definí el alcance del MVP, el backlog priorizado, el impact map y los escenarios de aceptación en Gherkin | Python, OpenAPI 3.1, Docker |
+|---|---|
+| [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real *(equipo de 6)*. Fui **Product Owner**: definí el alcance del MVP, el backlog priorizado, el impact map y los escenarios de aceptación en Gherkin |
 | [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada 
 | [Quiet System](https://github.com/DrrFunky/quiet-system) | Monitor de ruido ambiental que clasifica el nivel sonoro y publica alertas por MQTT a un dashboard con historial 
 | [AddCars]([https://github.com/USUARIO/REPO](https://github.com/shastin-nav/AddCars)) | App de escritorio para arriendo de autos del ramo Programación Avanzada (en equipo): login por roles, filtros de vehículos y gestión de contratos, con patrón MVC |
