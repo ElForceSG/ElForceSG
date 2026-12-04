@@ -1,4 +1,4 @@
-## Hola, soy Emilio Santibáñez 👋
+## Hola, soy Emilio Santibáñez 
 
 Estudio Ingeniería en Informática en la Universidad Bernardo O'Higgins (3.er año, ingreso 2024), en Talagante. Busco **práctica profesional** desde diciembre de 2026.
 
@@ -16,7 +16,7 @@ Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de 
 
 
 ### Proyectos en GitHub
-| Proyecto | Qué hace | Stack |
+| Proyecto | Qué es | Stack |
 |---|---|---|
 | [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real  | Python, OpenAPI 3.1, Docker |
 | [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada | Java, Swing, MySQL |
