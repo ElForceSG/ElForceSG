@@ -1,10 +1,10 @@
 ## Hola, soy Emilio Santibáñez 
 
-Estudio Ingeniería en Informática en la Universidad Bernardo O'Higgins (3.er año, ingreso 2024), en Talagante. Busco **práctica profesional** desde diciembre de 2026.
+Estudio Ingeniería en Informática en la Universidad Bernardo O'Higgins.
 
 Me interesa el desarrollo de software, las bases de datos y la automatización con hardware. Lo que más me distingue es que he trabajado esos tres frentes dentro de un mismo proyecto: la aplicación, el modelo de datos y el dispositivo.
 
-Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de datos o por el circuito, y cierro con una versión que se pueda probar.
+He Trabajado con Kanban (Trello) y ordenandome por entregables: parto por el modelo de datos o por el circuito, y cierro con una versión que se pueda probar.
 
 ### Tecnologías
 - Lenguajes: Java, C, C++, PHP, SQL, HTML/CSS
