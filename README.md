@@ -16,7 +16,7 @@ Trabajo con Kanban (Trello) y me ordeno por entregables: parto por el modelo de 
 
 
 ### Proyectos en GitHub
-| Proyecto | Qué hice | Stack |
+| Proyecto | Qué hace | Stack |
 |---|---|---|
 | [CrediScore](https://github.com/4Noisy/-equipo-lospapus--crediscore-) | Plataforma fintech de scoring crediticio y detección de fraude en tiempo real  | Python, OpenAPI 3.1, Docker |
 | [AddCars](https://github.com/shastin-nav/AddCars) | App de escritorio para arriendo de vehículos del ramo Programación Avanzada | Java, Swing, MySQL |
