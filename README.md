@@ -6,6 +6,8 @@ Me interesa el desarrollo de software, las bases de datos y la automatización c
 
 He Trabajado con Kanban (Trello) y ordenandome por entregables: parto por el modelo de datos o por el circuito, y cierro con una versión que se pueda probar.
 
+Puedes revisar mi perfil mas en detalle en: https://elforcesg.github.io
+
 ### Tecnologías
 - Lenguajes: Java, C, C++, PHP, SQL, HTML/CSS
 - Datos: MySQL, modelamiento de bases de datos, consultas SQL
